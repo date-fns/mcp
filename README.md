@@ -4,6 +4,10 @@ date-fns documentation MCP server.
 
 🚧 Work in progress, **follow for updates on [Twitter](https://twitter.com/kossnocorp) or [Bluesky](https://bsky.app/profile/koss.nocorp.me)**
 
+<a href="https://glama.ai/mcp/servers/@date-fns/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@date-fns/mcp/badge" alt="date-fns MCP server" />
+</a>
+
 ## Running
 
 ### VS Code
